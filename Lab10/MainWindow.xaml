@@ -1,0 +1,34 @@
+﻿<Window x:Class="Lab10.MainWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        Title="Кольори" Height="400" Width="400" WindowStartupLocation="CenterScreen">
+    <Grid Margin="10">
+        <Grid.RowDefinitions>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="*"/>
+        </Grid.RowDefinitions>
+        <Grid.ColumnDefinitions>
+            <ColumnDefinition Width="60"/>
+            <ColumnDefinition Width="*"/>
+        </Grid.ColumnDefinitions>
+
+        <Label Grid.Row="0" Grid.Column="0" Content="Alpha:" VerticalAlignment="Center"/>
+        <Slider x:Name="slAlpha" Grid.Row="0" Grid.Column="1" Minimum="0" Maximum="255" Value="255" VerticalAlignment="Center" ValueChanged="Slider_ValueChanged"/>
+
+        <Label Grid.Row="1" Grid.Column="0" Content="Red:" VerticalAlignment="Center"/>
+        <Slider x:Name="slRed" Grid.Row="1" Grid.Column="1" Minimum="0" Maximum="255" Value="0" VerticalAlignment="Center" ValueChanged="Slider_ValueChanged"/>
+
+        <Label Grid.Row="2" Grid.Column="0" Content="Green:" VerticalAlignment="Center"/>
+        <Slider x:Name="slGreen" Grid.Row="2" Grid.Column="1" Minimum="0" Maximum="255" Value="0" VerticalAlignment="Center" ValueChanged="Slider_ValueChanged"/>
+
+        <Label Grid.Row="3" Grid.Column="0" Content="Blue:" VerticalAlignment="Center"/>
+        <Slider x:Name="slBlue" Grid.Row="3" Grid.Column="1" Minimum="0" Maximum="255" Value="0" VerticalAlignment="Center" ValueChanged="Slider_ValueChanged"/>
+
+        <DockPanel x:Name="dockPanel" Grid.Row="4" Grid.ColumnSpan="2" VerticalAlignment="Bottom" Height="200" Margin="0,20,0,0">
+            <Image x:Name="imgView" Stretch="Uniform"/>
+        </DockPanel>
+    </Grid>
+</Window>
